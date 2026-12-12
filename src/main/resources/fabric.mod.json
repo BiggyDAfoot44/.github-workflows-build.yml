@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "godzilla",
+  "version": "${version}",
+  "name": "Godzilla",
+  "description": "Become Godzilla in VR (requires Vivecraft).",
+  "authors": ["You"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.godzilla.GodzillaMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "fabric-api": "*",
+    "vivecraft": "*"
+  }
+}
